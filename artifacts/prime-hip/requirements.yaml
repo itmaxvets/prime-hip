@@ -1,0 +1,29 @@
+packages:
+  "framer-motion": "For premium smooth animations, scroll reveals, and micro-interactions"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For conditional class merging without conflicts"
+  "react-hook-form": "For robust lead capture form handling"
+  "@hookform/resolvers": "For Zod schema validation with React Hook Form"
+  "zod": "For form validation schemas"
+
+images:
+  - path: "artifacts/prime-hip/public/images/hero-implant.png"
+    description: "Futuristic, high-end 3D macro render of a medical-grade titanium canine total hip replacement implant on a clean pristine white background with subtle teal (#00B5A3) accent lighting. Precision, medical, sharp."
+    aspect_ratio: "16:9"
+  - path: "artifacts/prime-hip/public/images/dr-kunal.png"
+    description: "Professional portrait of a confident, knowledgeable Indian veterinary surgeon in a modern, brightly lit clinical setting. Wearing premium scrubs. Trustworthy, warm, medical precision."
+    aspect_ratio: "1:1"
+  - path: "artifacts/prime-hip/public/images/happy-dog.png"
+    description: "A joyful, healthy active large breed dog (like a German Shepherd or Golden Retriever) running freely in a vibrant green park on a sunny day. Cinematic photography, high quality."
+    aspect_ratio: "16:9"
+  - path: "artifacts/prime-hip/public/images/clinic-surgery.png"
+    description: "An ultra-modern, pristine veterinary surgery room with high-tech monitors and equipment. Clean white and stainless steel surfaces with glowing teal LED accents. Futuristic, sterile, premium."
+    aspect_ratio: "16:9"
+  - path: "artifacts/prime-hip/public/images/biomechanics.png"
+    description: "Abstract digital visualization of canine hip biomechanics. Glowing wireframe lines, data points, and precision medical angles overlaying a structural model. Deep technical feel, teal and white."
+    aspect_ratio: "16:9"
+
+notes:
+  - "Using provided @workspace/api-client-react hooks for TanStack Query integration."
+  - "Custom SSE client built for /api/anthropic/conversations/{id}/messages streaming."
+  - "Assuming Wouter is used for routing."

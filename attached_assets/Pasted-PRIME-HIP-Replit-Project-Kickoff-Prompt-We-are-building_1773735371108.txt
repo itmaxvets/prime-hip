@@ -1,0 +1,91 @@
+PRIME HIP — Replit Project Kickoff Prompt
+
+We are building a production-grade, SEO-optimised lead generation website for Prime Hip — a Made in India, medical-grade canine total hip replacement (THR) implant system invented by Dr. Kunal Sharma.
+
+What this site must do
+
+Generate and capture surgeon leads into a CRM
+Educate three audiences: veterinary surgeons, clinic owners, and pet owners
+Showcase the product, clinical cases, and surgeon testimonials
+Host an AI-powered chatbot (Claude API) for FAQs and lead qualification
+Embed 3D animations and video content
+Rank on Google (SEO-first architecture)
+
+
+Tech Stack — do not deviate
+
+Framework: Next.js 14, App Router
+Styling: Tailwind CSS
+Animations: Framer Motion
+3D Hero: Spline (embed) or Three.js
+AI Chatbot: Anthropic Claude API (claude-sonnet-4-20250514) via Next.js API route
+Lead Capture: API route → CRM webhook (URL to be added later)
+Email: Resend API
+SEO: Next.js Metadata API, JSON-LD MedicalDevice schema, sitemap.xml, robots.txt
+Hosting: Replit + custom domain
+
+
+Brand
+
+Primary colour: Teal #00B5A3
+Background: White
+Text: Near-black #0A0A0A
+Font: Inter (headings bold, body regular)
+Logo: provided as PNG (light version — black + teal)
+Tone: Futuristic, precision medical, proudly Indian
+
+
+Pages to build
+
+/ — Home
+/product — Product & Technology
+/clinical-cases — Cases & Testimonials
+/for-pet-owners — Pet Owner Education
+/find-a-surgeon — Clinic / Surgeon Directory
+/about — Dr. Kunal Sharma — Inventor Story
+/contact — Lead Form + Book Demo
+
+
+Global components
+
+Sticky navbar with audience CTAs
+Floating AI chatbot widget (all pages)
+Footer with lead CTA
+Cookie consent banner
+
+
+Folder structure to initialise
+/app
+  /page.tsx              ← Home
+  /product/page.tsx
+  /clinical-cases/page.tsx
+  /for-pet-owners/page.tsx
+  /find-a-surgeon/page.tsx
+  /about/page.tsx
+  /contact/page.tsx
+  /api
+    /chat/route.ts       ← Claude chatbot API
+    /lead/route.ts       ← CRM lead capture
+/components
+  /Navbar.tsx
+  /Footer.tsx
+  /ChatWidget.tsx
+  /LeadForm.tsx
+/lib
+  /claude.ts
+  /crm.ts
+/public
+  /logo.png
+/styles
+  /globals.css
+
+Start by:
+
+Initialising the Next.js 14 App Router project
+Installing: tailwindcss, framer-motion, @anthropic-ai/sdk, resend
+Setting up tailwind.config.ts with the brand colours above
+Creating the full folder structure
+Building the Navbar and Footer first
+Then build the Home page
+
+Do not add placeholder lorem ipsum. Use real Prime Hip product language throughout.
