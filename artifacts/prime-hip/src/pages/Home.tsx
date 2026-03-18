@@ -74,7 +74,7 @@ export default function Home() {
               </span>
             </h1>
 
-            <p className="text-xl text-muted-foreground mb-10 leading-relaxed max-w-lg">
+            <p className="text-xl text-[#404040] mb-10 leading-relaxed max-w-lg">
               Prime Hip — India's first medical-grade canine Total Hip Replacement implant. Titanium-precision. Purpose-built. Life-restoring.
             </p>
 
@@ -144,7 +144,7 @@ export default function Home() {
                 <h3 className="text-4xl font-display font-extrabold mb-1 text-foreground">
                   {item.isText ? item.text : <CountUp to={item.countTo!} suffix={item.suffix} />}
                 </h3>
-                <p className="text-sm text-muted-foreground font-medium">{item.label}</p>
+                <p className="text-sm text-[#404040] font-medium">{item.label}</p>
               </motion.div>
             ))}
           </div>
@@ -158,7 +158,7 @@ export default function Home() {
             <h2 className="text-4xl md:text-5xl font-display font-extrabold mb-4 tracking-tight">
               Built for Everyone
             </h2>
-            <p className="text-muted-foreground text-lg">
+            <p className="text-[#404040] text-lg">
               Whether you're performing the surgery, running the clinic, or caring for your dog — Prime Hip delivers.
             </p>
           </div>
@@ -208,7 +208,7 @@ export default function Home() {
                   <h3 className="text-2xl font-extrabold font-display mb-3 group-hover:text-[#00B5A3] transition-colors duration-200">
                     {card.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm mb-7 leading-relaxed">{card.desc}</p>
+                  <p className="text-[#404040] text-sm mb-7 leading-relaxed">{card.desc}</p>
                   <Link
                     href={card.link}
                     className="text-[#00B5A3] font-bold text-sm inline-flex items-center gap-1.5 group-hover:gap-3 transition-all duration-200"
@@ -256,7 +256,7 @@ export default function Home() {
               </div>
               <div className="text-left">
                 <div className="font-bold text-lg">Dr. Priya Menon</div>
-                <div className="text-sm text-muted-foreground">Certified Prime Hip Surgeon, Bangalore</div>
+                <div className="text-sm text-[#404040]">Certified Prime Hip Surgeon, Bangalore</div>
               </div>
             </div>
           </motion.div>

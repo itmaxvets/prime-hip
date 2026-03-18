@@ -34,7 +34,7 @@ export default function PetOwners() {
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6">
             Giving Their <span className="text-primary">Joy Back</span>
           </h1>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-lg text-[#404040]">
             A guide for pet parents navigating hip dysplasia and joint pain. Learn how total hip replacement can give your best friend a pain-free life.
           </p>
         </div>
@@ -42,7 +42,7 @@ export default function PetOwners() {
 
       {/* Content */}
       <section className="py-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="prose prose-lg text-muted-foreground mb-16">
+        <div className="prose prose-lg text-[#404040] mb-16">
           <h2 className="text-foreground font-display font-bold">Understanding Hip Dysplasia</h2>
           <p>
             Hip dysplasia is a genetic condition where the hip joint doesn't develop correctly, leading to a loose fit. Over time, this causes the cartilage to wear away, resulting in painful osteoarthritis.
@@ -68,18 +68,18 @@ export default function PetOwners() {
                 className="border border-border rounded-2xl overflow-hidden bg-white shadow-sm"
               >
                 <button
-                  className="w-full px-6 py-5 flex items-center justify-between font-bold text-left hover:bg-gray-50 transition-colors"
+                  className="w-full px-6 py-5 flex items-center justify-between font-bold text-left hover:bg-[#F8FFFE] transition-colors"
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
                 >
                   {faq.q}
-                  <ChevronDown className={cn("w-5 h-5 text-muted-foreground transition-transform duration-300", openFaq === i ? "rotate-180" : "")} />
+                  <ChevronDown className={cn("w-5 h-5 text-[#404040] transition-transform duration-300", openFaq === i ? "rotate-180" : "")} />
                 </button>
                 <motion.div
                   initial={false}
                   animate={{ height: openFaq === i ? "auto" : 0, opacity: openFaq === i ? 1 : 0 }}
                   className="overflow-hidden"
                 >
-                  <div className="p-6 pt-0 text-muted-foreground leading-relaxed border-t border-border mt-1">
+                  <div className="p-6 pt-0 text-[#404040] leading-relaxed border-t border-border mt-1">
                     {faq.a}
                   </div>
                 </motion.div>
@@ -97,7 +97,7 @@ export default function PetOwners() {
           </p>
           <Link 
             href="/find-a-surgeon"
-            className="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-xl font-bold hover:bg-gray-50 transition-colors relative z-10"
+            className="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-xl font-bold hover:bg-[#F8FFFE] transition-colors relative z-10"
           >
             Find a Certified Surgeon <ArrowRight className="w-5 h-5" />
           </Link>

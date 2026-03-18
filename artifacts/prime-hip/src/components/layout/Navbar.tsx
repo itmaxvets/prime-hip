@@ -61,7 +61,7 @@ export default function Navbar() {
               href={link.href}
               className={cn(
                 "text-sm font-semibold transition-colors hover:text-[#00B5A3] relative group",
-                location === link.href ? "text-[#00B5A3]" : "text-muted-foreground"
+                location === link.href ? "text-[#00B5A3]" : "text-[#1a1a1a]"
               )}
             >
               {link.label}
@@ -110,7 +110,7 @@ export default function Navbar() {
                     "px-4 py-3 rounded-xl text-sm font-semibold transition-colors",
                     location === link.href
                       ? "bg-[#00B5A3]/10 text-[#00B5A3]"
-                      : "text-foreground hover:bg-gray-50"
+                      : "text-foreground hover:bg-[#F8FFFE]"
                   )}
                 >
                   {link.label}

@@ -121,7 +121,7 @@ export default function ClinicalCases() {
                 Real Results.
               </span>
             </h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            <p className="text-xl text-[#404040] max-w-2xl mx-auto leading-relaxed">
               Every Prime Hip surgery is a data point. Every recovered dog is proof. Here's the clinical evidence, direct from the operating table.
             </p>
           </motion.div>
@@ -145,7 +145,7 @@ export default function ClinicalCases() {
                   <CountUp to={s.to} suffix={s.suffix} prefix={s.prefix} />
                 </div>
                 <div className="text-white font-bold text-sm mb-1">{s.label}</div>
-                <div className="text-gray-500 text-xs">{s.detail}</div>
+                <div className="text-[#555] text-xs">{s.detail}</div>
               </motion.div>
             ))}
           </div>
@@ -163,7 +163,7 @@ export default function ClinicalCases() {
             className="mb-16"
           >
             <h2 className="text-4xl font-display font-extrabold mb-3">Recent Patient Outcomes</h2>
-            <p className="text-muted-foreground text-lg">Four cases. Four breeds. Four lives transformed.</p>
+            <p className="text-[#404040] text-lg">Four cases. Four breeds. Four lives transformed.</p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -200,15 +200,15 @@ export default function ClinicalCases() {
                       <h3 className="text-2xl font-extrabold font-display text-foreground group-hover:text-[#00B5A3] transition-colors">
                         {c.name}
                       </h3>
-                      <p className="text-sm text-muted-foreground">
+                      <p className="text-sm text-[#404040]">
                         {c.breed} · {c.age} · {c.weight}
                       </p>
                     </div>
                     <CheckCircle2 className="w-6 h-6 text-[#00B5A3] shrink-0 mt-1" />
                   </div>
 
-                  <div className="bg-gray-50 rounded-2xl p-4 mb-5">
-                    <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-1">Diagnosis</div>
+                  <div className="bg-[#F8FFFE] rounded-2xl p-4 mb-5">
+                    <div className="text-xs font-bold uppercase tracking-widest text-[#404040] mb-1">Diagnosis</div>
                     <p className="text-sm font-semibold text-foreground">{c.condition}</p>
                   </div>
 
@@ -225,7 +225,7 @@ export default function ClinicalCases() {
                     </div>
                     <div>
                       <div className="text-xs font-bold text-foreground">{c.surgeon}</div>
-                      <div className="text-xs text-muted-foreground">{c.clinic}</div>
+                      <div className="text-xs text-[#404040]">{c.clinic}</div>
                     </div>
                   </div>
                 </div>
@@ -236,7 +236,7 @@ export default function ClinicalCases() {
       </section>
 
       {/* SURGEON TESTIMONIALS */}
-      <section className="py-28 bg-gray-50/70">
+      <section className="py-28 bg-[#F8FFFE]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -246,7 +246,7 @@ export default function ClinicalCases() {
             className="text-center mb-20"
           >
             <h2 className="text-4xl font-display font-extrabold mb-4">What Surgeons Say</h2>
-            <p className="text-muted-foreground text-lg">From the professionals who use Prime Hip every week.</p>
+            <p className="text-[#404040] text-lg">From the professionals who use Prime Hip every week.</p>
           </motion.div>
 
           <div className="grid md:grid-cols-3 gap-8">
@@ -273,7 +273,7 @@ export default function ClinicalCases() {
                 </p>
                 <div className="pt-5 border-t border-border">
                   <div className="font-bold text-sm text-foreground">{t.name}</div>
-                  <div className="text-xs text-muted-foreground mt-0.5 leading-relaxed">{t.role}</div>
+                  <div className="text-xs text-[#404040] mt-0.5 leading-relaxed">{t.role}</div>
                 </div>
               </motion.div>
             ))}

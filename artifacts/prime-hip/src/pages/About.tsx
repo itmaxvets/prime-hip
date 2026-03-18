@@ -62,7 +62,7 @@ export default function About() {
                 Sharma
               </span>
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed mb-8 max-w-lg">
+            <p className="text-xl text-[#404040] leading-relaxed mb-8 max-w-lg">
               Senior Orthopaedic Surgeon. MRCVS. 3rd generation veterinarian.
               Listed in the Limca Book of Records 2020–21.
             </p>
@@ -82,7 +82,7 @@ export default function About() {
                   </div>
                   <div>
                     <div className="font-bold text-sm text-foreground leading-snug">{c.label}</div>
-                    <div className="text-xs text-muted-foreground mt-0.5 leading-snug">{c.sub}</div>
+                    <div className="text-xs text-[#404040] mt-0.5 leading-snug">{c.sub}</div>
                   </div>
                 </motion.div>
               ))}
@@ -135,7 +135,7 @@ export default function About() {
                   <h.icon className="w-6 h-6 text-[#00B5A3]" />
                 </div>
                 <div className="text-2xl font-display font-extrabold text-foreground mb-1">{h.stat}</div>
-                <div className="text-xs text-muted-foreground font-medium leading-snug">{h.label}</div>
+                <div className="text-xs text-[#404040] font-medium leading-snug">{h.label}</div>
               </motion.div>
             ))}
           </div>
@@ -188,7 +188,7 @@ export default function About() {
                   <span className="inline-block w-1.5 h-5 rounded-full bg-[#00B5A3]" />
                   {block.heading}
                 </h3>
-                <p className="text-muted-foreground leading-relaxed text-base pl-4">{block.text}</p>
+                <p className="text-[#404040] leading-relaxed text-base pl-4">{block.text}</p>
               </motion.div>
             ))}
           </div>
@@ -196,7 +196,7 @@ export default function About() {
       </section>
 
       {/* AFFILIATIONS */}
-      <section className="py-20 bg-gray-50/80">
+      <section className="py-20 bg-[#F8FFFE]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -213,14 +213,14 @@ export default function About() {
               <h3 className="text-2xl font-display font-extrabold mb-8">
                 Memberships & Achievements
               </h3>
-              <div className="grid sm:grid-cols-2 gap-4 text-sm text-muted-foreground">
+              <div className="grid sm:grid-cols-2 gap-4 text-sm text-[#404040]">
                 {[
                   { label: "MRCVS", value: "Member, Royal College of Veterinary Surgeons, United Kingdom" },
                   { label: "AO VET Member", value: "AO Foundation — International expertise in veterinary fracture management" },
                   { label: "ESVOT Member", value: "European Society of Veterinary Orthopaedics & Traumatology" },
                   { label: "Limca Book of Records", value: "Listed 2020–2021 for outstanding contribution to veterinary medicine in India" },
                 ].map((item, i) => (
-                  <div key={i} className="bg-gray-50 rounded-xl p-4 border border-border">
+                  <div key={i} className="bg-[#F8FFFE] rounded-xl p-4 border border-border">
                     <div className="font-bold text-foreground text-xs uppercase tracking-wider mb-1">{item.label}</div>
                     <div className="text-xs leading-relaxed">{item.value}</div>
                   </div>

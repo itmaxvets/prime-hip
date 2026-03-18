@@ -98,7 +98,7 @@ export default function Product() {
               </span><br />
               Built for Life.
             </h1>
-            <p className="text-xl text-muted-foreground mb-10 leading-relaxed max-w-lg">
+            <p className="text-xl text-[#404040] mb-10 leading-relaxed max-w-lg">
               Every element of the Prime Hip system — from metallurgy to modular geometry — is engineered to restore
               full, pain-free mobility for the lifetime of the patient.
             </p>
@@ -138,7 +138,7 @@ export default function Product() {
                 <Shield className="w-5 h-5 text-[#00B5A3]" />
               </div>
               <div>
-                <div className="text-xs text-muted-foreground">Quality Standard</div>
+                <div className="text-xs text-[#404040]">Quality Standard</div>
                 <div className="font-bold text-sm">ISO 13485 Compliant</div>
               </div>
             </div>
@@ -159,7 +159,7 @@ export default function Product() {
             <h2 className="text-4xl md:text-5xl font-display font-extrabold mb-4 tracking-tight">
               Three Pillars of Innovation
             </h2>
-            <p className="text-muted-foreground text-lg">
+            <p className="text-[#404040] text-lg">
               Each design decision in Prime Hip exists to solve a specific clinical failure mode identified in existing implants.
             </p>
           </motion.div>
@@ -185,7 +185,7 @@ export default function Product() {
                 <h3 className="text-xl font-extrabold font-display mb-3 group-hover:text-[#00B5A3] transition-colors">
                   {p.title}
                 </h3>
-                <p className="text-muted-foreground leading-relaxed text-sm">{p.description}</p>
+                <p className="text-[#404040] leading-relaxed text-sm">{p.description}</p>
               </motion.div>
             ))}
           </div>
@@ -193,7 +193,7 @@ export default function Product() {
       </section>
 
       {/* CLINICAL SPECS TABLE */}
-      <section className="py-28 bg-gray-50/80">
+      <section className="py-28 bg-[#F8FFFE]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -203,7 +203,7 @@ export default function Product() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl font-display font-extrabold mb-4">Clinical Specifications</h2>
-            <p className="text-muted-foreground text-lg">Full implant system data sheet — for surgical planning and procurement.</p>
+            <p className="text-[#404040] text-lg">Full implant system data sheet — for surgical planning and procurement.</p>
           </motion.div>
 
           <motion.div
@@ -226,18 +226,18 @@ export default function Product() {
                     <tr
                       key={i}
                       className={`border-b last:border-0 border-border/50 transition-colors hover:bg-teal-50/30 ${
-                        i % 2 === 0 ? "bg-white" : "bg-gray-50/40"
+                        i % 2 === 0 ? "bg-white" : "bg-white"
                       }`}
                     >
                       <td className="px-8 py-4 font-semibold text-sm text-foreground">{row.label}</td>
-                      <td className="px-8 py-4 text-sm text-muted-foreground font-mono">{row.value}</td>
+                      <td className="px-8 py-4 text-sm text-[#404040] font-mono">{row.value}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <div className="p-8 border-t border-border bg-gradient-to-r from-[#00B5A3]/5 to-white flex flex-col sm:flex-row items-center justify-between gap-4">
-              <p className="text-sm text-muted-foreground">
+              <p className="text-sm text-[#404040]">
                 Full specifications available in the surgical technique guide.
               </p>
               <a
@@ -301,7 +301,7 @@ export default function Product() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl font-display font-extrabold mb-4">Why THR? Why Prime Hip?</h2>
-            <p className="text-muted-foreground text-lg">Total Hip Replacement is the gold standard. Prime Hip sets the new benchmark within it.</p>
+            <p className="text-[#404040] text-lg">Total Hip Replacement is the gold standard. Prime Hip sets the new benchmark within it.</p>
           </motion.div>
 
           <motion.div
@@ -314,11 +314,11 @@ export default function Product() {
             <div className="overflow-x-auto">
               <table className="w-full text-left">
                 <thead>
-                  <tr className="border-b border-border bg-gray-50">
-                    <th className="px-8 py-5 text-sm font-semibold text-muted-foreground">Feature</th>
+                  <tr className="border-b border-border bg-[#F8FFFE]">
+                    <th className="px-8 py-5 text-sm font-semibold text-[#404040]">Feature</th>
                     <th className="px-8 py-5 text-sm font-bold text-[#00B5A3]">Prime Hip THR</th>
-                    <th className="px-8 py-5 text-sm font-semibold text-muted-foreground">FHO Surgery</th>
-                    <th className="px-8 py-5 text-sm font-semibold text-muted-foreground">Medical Mgmt</th>
+                    <th className="px-8 py-5 text-sm font-semibold text-[#404040]">FHO Surgery</th>
+                    <th className="px-8 py-5 text-sm font-semibold text-[#404040]">Medical Mgmt</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-border">
@@ -337,8 +337,8 @@ export default function Product() {
                           <CheckCircle2 className="w-4 h-4 text-[#00B5A3]" /> {row.a}
                         </span>
                       </td>
-                      <td className="px-8 py-4 text-sm text-muted-foreground">{row.b}</td>
-                      <td className="px-8 py-4 text-sm text-muted-foreground">{row.c}</td>
+                      <td className="px-8 py-4 text-sm text-[#404040]">{row.b}</td>
+                      <td className="px-8 py-4 text-sm text-[#404040]">{row.c}</td>
                     </tr>
                   ))}
                 </tbody>

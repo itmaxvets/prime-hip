@@ -55,7 +55,7 @@ export default function ChatWidget() {
             </div>
 
             {/* Messages */}
-            <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50/50">
+            <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-[#F8FFFE]">
               {messages.length === 0 && !isTyping && (
                 <div className="h-full flex flex-col items-center justify-center text-center text-muted-foreground">
                   <Loader2 className="w-8 h-8 animate-spin mb-4 text-primary" />
@@ -111,7 +111,7 @@ export default function ChatWidget() {
         onClick={toggleChat}
         className={cn(
           "fixed bottom-6 right-6 sm:right-8 w-14 h-14 rounded-full flex items-center justify-center shadow-xl transition-all duration-300 z-50 group hover:scale-105",
-          isOpen ? "bg-white text-foreground hover:bg-gray-50" : "bg-primary text-white shadow-primary/30"
+          isOpen ? "bg-white text-foreground hover:bg-[#F8FFFE]" : "bg-primary text-white shadow-primary/30"
         )}
       >
         {isOpen ? <X className="w-6 h-6" /> : <MessageCircle className="w-6 h-6 group-hover:animate-pulse" />}

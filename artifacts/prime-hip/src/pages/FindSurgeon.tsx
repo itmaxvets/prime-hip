@@ -45,7 +45,7 @@ export default function FindSurgeon() {
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6">
             Find a <span className="text-primary">Certified Surgeon</span>
           </h1>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-lg text-[#404040]">
             Our network of rigorously trained veterinary orthopedic surgeons across India are ready to help your pet.
           </p>
         </div>
@@ -70,13 +70,13 @@ export default function FindSurgeon() {
               </div>
               
               <div className="space-y-3 mb-6">
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-sm text-[#404040]">
                   <MapPin className="w-4 h-4 text-primary" /> {surgeon.city}
                 </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-sm text-[#404040]">
                   <Phone className="w-4 h-4 text-primary" /> {surgeon.phone}
                 </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-sm text-[#404040]">
                   <Mail className="w-4 h-4 text-primary" /> {surgeon.email}
                 </div>
               </div>
@@ -96,9 +96,9 @@ export default function FindSurgeon() {
           ))}
         </div>
         
-        <div className="mt-16 text-center bg-gray-50 border border-border rounded-2xl p-8">
+        <div className="mt-16 text-center bg-[#F8FFFE] border border-border rounded-2xl p-8">
           <h3 className="font-display font-bold text-xl mb-2">Are you a veterinary surgeon?</h3>
-          <p className="text-muted-foreground mb-6">Join our network and offer the Prime Hip system at your clinic.</p>
+          <p className="text-[#404040] mb-6">Join our network and offer the Prime Hip system at your clinic.</p>
           <Link 
             href="/contact"
             className="inline-block px-6 py-3 bg-foreground text-white rounded-lg font-medium hover:bg-gray-800 transition-colors"

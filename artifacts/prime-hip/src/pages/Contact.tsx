@@ -57,14 +57,14 @@ export default function Contact() {
   };
 
   return (
-    <main className="w-full pt-24 pb-24 bg-gray-50 min-h-screen">
+    <main className="w-full pt-24 pb-24 bg-[#F8FFFE] min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6">
             Let's <span className="text-primary">Connect</span>
           </h1>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-lg text-[#404040]">
             Whether you want to offer Prime Hip at your clinic or need an implant for your dog, our team is ready to assist you.
           </p>
         </div>
@@ -82,7 +82,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <div className="font-semibold text-sm">Headquarters</div>
-                    <div className="text-sm text-muted-foreground">Level 4, Innova Tower,<br/>Andheri East, Mumbai 400053</div>
+                    <div className="text-sm text-[#404040]">Level 4, Innova Tower,<br/>Andheri East, Mumbai 400053</div>
                   </div>
                 </div>
 
@@ -92,7 +92,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <div className="font-semibold text-sm">Phone</div>
-                    <div className="text-sm text-muted-foreground">+91 1800-HIP-DOG</div>
+                    <div className="text-sm text-[#404040]">+91 1800-HIP-DOG</div>
                   </div>
                 </div>
 
@@ -102,7 +102,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <div className="font-semibold text-sm">Email</div>
-                    <div className="text-sm text-muted-foreground">contact@primehip.in</div>
+                    <div className="text-sm text-[#404040]">contact@primehip.in</div>
                   </div>
                 </div>
               </div>
@@ -122,7 +122,7 @@ export default function Contact() {
                     <CheckCircle2 className="w-10 h-10" />
                   </div>
                   <h3 className="text-2xl font-bold font-display mb-2">Inquiry Received!</h3>
-                  <p className="text-muted-foreground">Thank you for reaching out. A Prime Hip representative will contact you within 24 hours.</p>
+                  <p className="text-[#404040]">Thank you for reaching out. A Prime Hip representative will contact you within 24 hours.</p>
                   <button 
                     onClick={() => { setSubmitted(false); form.reset(); }}
                     className="mt-8 text-primary font-semibold hover:underline"
@@ -137,7 +137,7 @@ export default function Contact() {
                       <label className="text-sm font-semibold text-foreground">I am a...</label>
                       <select 
                         {...form.register("leadType")}
-                        className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                       >
                         <option value="surgeon">Veterinary Surgeon</option>
                         <option value="clinic_owner">Clinic Owner / Admin</option>
@@ -151,7 +151,7 @@ export default function Contact() {
                       <label className="text-sm font-semibold text-foreground">Full Name *</label>
                       <input 
                         {...form.register("name")}
-                        className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="Dr. John Doe"
                       />
                       {form.formState.errors.name && <p className="text-sm text-red-500">{form.formState.errors.name.message}</p>}
@@ -162,7 +162,7 @@ export default function Contact() {
                       <input 
                         {...form.register("email")}
                         type="email"
-                        className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="john@clinic.com"
                       />
                       {form.formState.errors.email && <p className="text-sm text-red-500">{form.formState.errors.email.message}</p>}
@@ -172,7 +172,7 @@ export default function Contact() {
                       <label className="text-sm font-semibold text-foreground">Phone Number *</label>
                       <input 
                         {...form.register("phone")}
-                        className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="+91 98765 43210"
                       />
                       {form.formState.errors.phone && <p className="text-sm text-red-500">{form.formState.errors.phone.message}</p>}
@@ -182,7 +182,7 @@ export default function Contact() {
                       <label className="text-sm font-semibold text-foreground">Clinic / Hospital Name</label>
                       <input 
                         {...form.register("clinic")}
-                        className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="City Vet Care"
                       />
                     </div>
@@ -191,7 +191,7 @@ export default function Contact() {
                       <label className="text-sm font-semibold text-foreground">City *</label>
                       <input 
                         {...form.register("city")}
-                        className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="Mumbai"
                       />
                       {form.formState.errors.city && <p className="text-sm text-red-500">{form.formState.errors.city.message}</p>}
@@ -203,7 +203,7 @@ export default function Contact() {
                     <textarea 
                       {...form.register("message")}
                       rows={4}
-                      className="w-full px-4 py-3 rounded-xl border border-border bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all resize-none"
+                      className="w-full px-4 py-3 rounded-xl border border-border bg-[#F8FFFE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all resize-none"
                       placeholder="How can we help you?"
                     />
                   </div>
