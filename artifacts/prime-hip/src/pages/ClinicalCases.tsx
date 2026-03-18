@@ -104,9 +104,9 @@ export default function ClinicalCases() {
         <div className="absolute inset-0 -z-10">
           <div className="absolute inset-0 bg-gradient-to-br from-white via-teal-50/40 to-white" />
           <motion.div
-            animate={{ scale: [1, 1.12, 1], opacity: [0.12, 0.2, 0.12] }}
+            animate={{ scale: [1, 1.12, 1], opacity: [0.05, 0.09, 0.05] }}
             transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -top-20 right-[-10%] w-[50vw] h-[50vw] rounded-full bg-[#00B5A3]/15 blur-[100px]"
+            className="absolute -top-20 right-[-10%] w-[50vw] h-[50vw] rounded-full bg-[#00B5A3]/8 blur-[50px]"
           />
           <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#00B5A3_1px,transparent_1px)] [background-size:28px_28px]" />
         </div>

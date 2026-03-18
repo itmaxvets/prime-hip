@@ -32,7 +32,7 @@ export default function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-white/90 backdrop-blur-xl border-b border-border/60 shadow-sm py-3"
+          ? "bg-white border-b border-[#E5E7EB] shadow-sm py-3"
           : "bg-transparent py-5"
       )}
     >
@@ -98,7 +98,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-white/95 backdrop-blur-xl border-t border-border"
+            className="lg:hidden bg-white border-t border-[#E5E7EB]"
           >
             <nav className="flex flex-col p-4 gap-2">
               {navLinks.map((link) => (

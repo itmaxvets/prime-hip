@@ -79,9 +79,9 @@ export default function Product() {
         <div className="absolute inset-0 -z-10">
           <div className="absolute inset-0 bg-gradient-to-br from-white via-teal-50/50 to-white" />
           <motion.div
-            animate={{ scale: [1, 1.12, 1], opacity: [0.15, 0.25, 0.15] }}
+            animate={{ scale: [1, 1.12, 1], opacity: [0.06, 0.10, 0.06] }}
             transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -top-20 -right-20 w-[55vw] h-[55vw] rounded-full bg-[#00B5A3]/15 blur-[120px]"
+            className="absolute -top-20 -right-20 w-[55vw] h-[55vw] rounded-full bg-[#00B5A3]/8 blur-[60px]"
           />
           <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#00B5A3_1px,transparent_1px)] [background-size:28px_28px]" />
         </div>
@@ -124,7 +124,7 @@ export default function Product() {
             transition={{ duration: 0.9, delay: 0.2 }}
             className="relative"
           >
-            <div className="absolute inset-0 bg-[#00B5A3]/20 blur-3xl rounded-full scale-110 -z-10" />
+            <div className="absolute inset-0 bg-[#00B5A3]/10 blur-2xl rounded-full scale-110 -z-10" />
             <div className="rounded-3xl overflow-hidden border border-[#00B5A3]/15 shadow-2xl shadow-[#00B5A3]/15 bg-gradient-to-br from-teal-50/70 to-white p-3">
               <img
                 src={`${import.meta.env.BASE_URL}images/biomechanics.png`}

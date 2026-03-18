@@ -27,14 +27,14 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <div className="absolute inset-0 bg-gradient-to-br from-white via-teal-50/60 to-white" />
           <motion.div
-            animate={{ scale: [1, 1.15, 1], opacity: [0.18, 0.28, 0.18] }}
+            animate={{ scale: [1, 1.15, 1], opacity: [0.07, 0.11, 0.07] }}
             transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-[-10%] left-[-5%] w-[60vw] h-[60vw] rounded-full bg-[#00B5A3]/20 blur-[120px]"
+            className="absolute top-[-10%] left-[-5%] w-[60vw] h-[60vw] rounded-full bg-[#00B5A3]/10 blur-[60px]"
           />
           <motion.div
-            animate={{ scale: [1.1, 1, 1.1], opacity: [0.12, 0.22, 0.12] }}
+            animate={{ scale: [1.1, 1, 1.1], opacity: [0.05, 0.09, 0.05] }}
             transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 2 }}
-            className="absolute bottom-[-10%] right-[-5%] w-[50vw] h-[50vw] rounded-full bg-[#00B5A3]/15 blur-[100px]"
+            className="absolute bottom-[-10%] right-[-5%] w-[50vw] h-[50vw] rounded-full bg-[#00B5A3]/8 blur-[50px]"
           />
           {/* Grid dot pattern */}
           <div className="absolute inset-0 opacity-[0.035] bg-[radial-gradient(#00B5A3_1px,transparent_1px)] [background-size:28px_28px]" />
@@ -226,9 +226,9 @@ export default function Home() {
       <section className="py-28 bg-white relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/2 h-full bg-teal-50/60 -z-10 rounded-l-[100px]" />
         <motion.div
-          animate={{ scale: [1, 1.1, 1], opacity: [0.08, 0.15, 0.08] }}
+          animate={{ scale: [1, 1.1, 1], opacity: [0.04, 0.08, 0.04] }}
           transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-10 right-20 w-96 h-96 rounded-full bg-[#00B5A3]/20 blur-3xl -z-10"
+          className="absolute top-10 right-20 w-96 h-96 rounded-full bg-[#00B5A3]/10 blur-2xl -z-10"
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
