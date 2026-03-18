@@ -1,45 +1,35 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { ArrowRight, Award, BookOpen, Globe, Lightbulb, ShieldCheck, Stethoscope } from "lucide-react";
+import { ArrowRight, BookOpen, Globe, Award, Star, Trophy } from "lucide-react";
 
-const timeline = [
+const credentials = [
   {
-    year: "2016",
-    title: "The Problem Identified",
-    text: "Dr. Sharma witnesses a Labrador denied life-changing surgery because the imported implant cost exceeds the family's means. He resolves to change this.",
+    icon: BookOpen,
+    label: "BVSc & AH",
+    sub: "Haryana Agricultural University, Hisar (2005)",
   },
   {
-    year: "2018",
-    title: "First Blueprints",
-    text: "After two years of anatomical research on Indian dog breeds, the first engineering drawings for Prime Hip are completed in collaboration with a Pune-based medical manufacturing facility.",
+    icon: Globe,
+    label: "MRCVS",
+    sub: "Member, Royal College of Veterinary Surgeons, UK",
   },
   {
-    year: "2020",
-    title: "Prototyping & Testing",
-    text: "Cadaveric trials and finite element analysis validate the stem geometry and HA coating parameters. Seven design iterations are completed before biocompatibility testing begins.",
+    icon: Award,
+    label: "Member AO VET",
+    sub: "AO Foundation — Veterinary Orthopaedics",
   },
   {
-    year: "2022",
-    title: "First Successful Surgery",
-    text: "Prime Hip performs its inaugural clinical implantation — a 5-year-old German Shepherd regains full, pain-free mobility within 8 weeks. The implant is deemed a clinical success.",
-  },
-  {
-    year: "2023",
-    title: "IP Registration & Scale",
-    text: "Design patents and trademarks are registered. Prime Hip begins training its first cohort of certified surgeons across Mumbai, Delhi, Bangalore, and Chennai.",
-  },
-  {
-    year: "2024",
-    title: "National Rollout",
-    text: "Prime Hip is now available to certified clinics across India. 200+ surgeries completed. The implant that began as a sketch is now restoring lives nationwide.",
+    icon: Star,
+    label: "Member ESVOT",
+    sub: "European Society of Veterinary Orthopaedics & Traumatology",
   },
 ];
 
-const credentials = [
-  { icon: Stethoscope, label: "DVM, MS (Vet. Orthopaedics)", sub: "Bombay Veterinary College" },
-  { icon: Award, label: "Diplomate, ACVS", sub: "American College of Veterinary Surgeons" },
-  { icon: Globe, label: "Fellowship", sub: "European College of Veterinary Surgeons, Zürich" },
-  { icon: BookOpen, label: "15+ Peer-Reviewed Publications", sub: "Canine THR & Biomechanics" },
+const highlights = [
+  { icon: Trophy, stat: "20 Years", label: "Experience" },
+  { icon: Award, stat: "3rd Gen.", label: "Veterinarian" },
+  { icon: Star, stat: "Limca", label: "Book of Records 2020–21" },
+  { icon: Globe, stat: "Max Vets", label: "Delhi & Aniheal Hospitals" },
 ];
 
 export default function About() {
@@ -64,30 +54,37 @@ export default function About() {
             transition={{ duration: 0.7 }}
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#00B5A3]/10 text-[#00856e] font-semibold text-xs mb-6 border border-[#00B5A3]/20">
-              🇮🇳 Inventor · Surgeon · Founder
+              🇮🇳 Sr. Orthopaedic Surgeon · 20 Years Experience
             </div>
             <h1 className="text-5xl lg:text-7xl font-display font-extrabold leading-[1.05] tracking-tight mb-6">
-              Dr. Kunal<br />
+              Dr. Kunal Dev<br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00B5A3] to-[#007d72]">
                 Sharma
               </span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed mb-8 max-w-lg">
-              Veterinary orthopaedic surgeon. Medical engineer. The man who decided that no dog in India should be denied a second chance at mobility because of where it was born.
+              Senior Orthopaedic Surgeon. MRCVS. 3rd generation veterinarian.
+              Listed in the Limca Book of Records 2020–21.
             </p>
 
             {/* Credentials */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
               {credentials.map((c, i) => (
-                <div key={i} className="flex items-start gap-3 p-4 rounded-2xl bg-white border border-border shadow-sm">
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.3 + i * 0.08, duration: 0.45 }}
+                  className="flex items-start gap-3 p-4 rounded-2xl bg-white border border-border shadow-sm"
+                >
                   <div className="w-9 h-9 rounded-xl bg-[#00B5A3]/10 flex items-center justify-center shrink-0">
                     <c.icon className="w-5 h-5 text-[#00B5A3]" />
                   </div>
                   <div>
                     <div className="font-bold text-sm text-foreground leading-snug">{c.label}</div>
-                    <div className="text-xs text-muted-foreground mt-0.5">{c.sub}</div>
+                    <div className="text-xs text-muted-foreground mt-0.5 leading-snug">{c.sub}</div>
                   </div>
-                </div>
+                </motion.div>
               ))}
             </div>
 
@@ -106,22 +103,46 @@ export default function About() {
             className="relative"
           >
             <div className="absolute inset-0 bg-[#00B5A3]/15 blur-3xl rounded-full scale-110 -z-10" />
-            <div className="rounded-3xl overflow-hidden shadow-2xl shadow-[#00B5A3]/20 border border-[#00B5A3]/10 aspect-[4/5]">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-[#00B5A3]/20 border border-[#00B5A3]/10 aspect-[4/5] bg-gradient-to-br from-teal-50 to-white">
               <img
-                src={`${import.meta.env.BASE_URL}images/dr-kunal.png`}
-                alt="Dr. Kunal Sharma"
-                className="w-full h-full object-cover"
+                src={`${import.meta.env.BASE_URL}images/dr-kunal.webp`}
+                alt="Dr. Kunal Dev Sharma"
+                className="w-full h-full object-cover object-top"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent p-8">
-                <div className="text-white font-display font-bold text-xl mb-0.5">Dr. Kunal Sharma</div>
-                <div className="text-white/70 text-sm">DVM, MS, Dipl. ACVS · Inventor & CMO, Prime Hip</div>
+                <div className="text-white font-display font-bold text-xl mb-0.5">Dr. Kunal Dev Sharma</div>
+                <div className="text-white/70 text-sm">Sr. Orthopaedic Surgeon · MRCVS · Max Vets, Delhi</div>
               </div>
             </div>
           </motion.div>
         </div>
       </section>
 
-      {/* THE INVENTION NARRATIVE */}
+      {/* HIGHLIGHT STAT CARDS */}
+      <section className="py-16 bg-white border-y border-border">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {highlights.map((h, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1, duration: 0.5 }}
+                className="flex flex-col items-center text-center p-6 rounded-2xl bg-gradient-to-br from-teal-50/60 to-white border border-[#00B5A3]/15 shadow-sm"
+              >
+                <div className="w-12 h-12 rounded-2xl bg-[#00B5A3]/10 flex items-center justify-center mb-4">
+                  <h.icon className="w-6 h-6 text-[#00B5A3]" />
+                </div>
+                <div className="text-2xl font-display font-extrabold text-foreground mb-1">{h.stat}</div>
+                <div className="text-xs text-muted-foreground font-medium leading-snug">{h.label}</div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FULL BIO */}
       <section className="py-28 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -132,28 +153,28 @@ export default function About() {
             className="flex items-center gap-4 mb-12"
           >
             <div className="w-12 h-12 rounded-2xl bg-[#00B5A3]/10 flex items-center justify-center">
-              <Lightbulb className="w-6 h-6 text-[#00B5A3]" />
+              <BookOpen className="w-6 h-6 text-[#00B5A3]" />
             </div>
-            <h2 className="text-4xl font-display font-extrabold">The Invention</h2>
+            <h2 className="text-4xl font-display font-extrabold">Background & Journey</h2>
           </motion.div>
 
           <div className="space-y-8">
             {[
               {
-                heading: "The Problem",
-                text: `For two decades, Indian veterinary surgeons performing Total Hip Replacement faced the same obstacle: the only reliable implants were imported from Europe and the United States. Import duties, logistics delays, and currency conversion pushed costs to levels that made the surgery inaccessible for most Indian pet owners. Dr. Sharma estimated that fewer than 5% of dogs in India who needed THR ever received it.`,
+                heading: "Roots & Early Training",
+                text: `Dr. Kunal Dev Sharma completed his graduation from Haryana Agricultural University (HAU), Hisar in 2005. His love for horses led him to train in equines in Hyderabad, after which he worked in South East Asia — specifically Kuala Lumpur, Malaysia — for a few years at a mixed animal practice.`,
               },
               {
-                heading: "The Resolution",
-                text: `In 2016, after witnessing a family turn away from surgery for their Labrador — not because the procedure wasn't viable, but because the implant alone cost ₹2,00,000 — Dr. Sharma made a decision. He would design India's own implant. Not an imitation of an import, but a system built from first principles for the dogs he treated every day.`,
+                heading: "A Legacy of Veterinary Medicine",
+                text: `Being a 3rd generation vet, Dr. Sharma inherited rich experience from his father and grandfather, who introduced the first private veterinary clinic in Old Delhi in 1952. This deep-rooted legacy shaped his commitment to advancing the standard of veterinary care in India.`,
               },
               {
-                heading: "The Build",
-                text: `Working with metallurgists at IIT Bombay and a CDSCO-registered manufacturing partner in Pune, Dr. Sharma spent four years in research, prototyping, and cadaveric validation. The result — the Prime Hip system — uses Ti-6Al-4V ELI titanium, a dual-mobility articulation, and a 100–150 µm hydroxyapatite coating. Every dimension was derived from CT data of Indian breed anatomy.`,
+                heading: "International Specialisation",
+                text: `He pursued ophthalmology as a speciality from Australia and is one of the few Indian veterinarians to hold membership of the Royal College of Veterinary Surgeons, UK (MRCVS). Dr. Sharma returned to India in 2011 after working in England, bringing with him a breadth of international clinical experience rare in Indian veterinary practice.`,
               },
               {
-                heading: "The Result",
-                text: `Prime Hip's first clinical implantation was performed in 2022. The patient — a 5-year-old German Shepherd named Arjun — ran without a limp eight weeks later. Since then, over 200 surgeries have been performed by Prime Hip certified surgeons across India, with a 98% success rate that rivals any imported system in the world.`,
+                heading: "Orthopaedics & Surgical Excellence",
+                text: `His interest in orthopaedics began in 2009 when he worked in an orthopaedic referral hospital in the UK. Since then he has trained intensively in spinal and trauma surgeries. He is an active member of AOvet and ESVOT, and performs minimally invasive, orthopaedic, and spinal procedures at Max Vets multi-speciality hospital, Delhi, and partner centres of Aniheal Hospitals. He was listed in the Limca Book of Records 2020–2021.`,
               },
             ].map((block, i) => (
               <motion.div
@@ -174,7 +195,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* IP / TRADEMARK CALLOUT */}
+      {/* AFFILIATIONS */}
       <section className="py-20 bg-gray-50/80">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -185,75 +206,28 @@ export default function About() {
             className="bg-white border-2 border-[#00B5A3]/25 rounded-3xl p-10 shadow-xl shadow-[#00B5A3]/8 relative overflow-hidden"
           >
             <div className="absolute top-0 right-0 w-64 h-64 bg-[#00B5A3]/6 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-            <div className="flex items-start gap-5 relative z-10">
-              <div className="w-14 h-14 rounded-2xl bg-[#00B5A3]/12 flex items-center justify-center shrink-0">
-                <ShieldCheck className="w-7 h-7 text-[#00B5A3]" />
+            <div className="relative z-10">
+              <div className="text-xs font-bold uppercase tracking-widest text-[#00B5A3] mb-2">
+                Professional Affiliations & Recognition
               </div>
-              <div>
-                <div className="text-xs font-bold uppercase tracking-widest text-[#00B5A3] mb-2">
-                  Intellectual Property
-                </div>
-                <h3 className="text-2xl font-display font-extrabold mb-4">
-                  Protected. Registered. Indian.
-                </h3>
-                <div className="grid sm:grid-cols-2 gap-4 text-sm text-muted-foreground">
-                  {[
-                    { label: "Design Patent", value: "Patent No. IN 2023/MUM/00891 — Dual Mobility THR System for Canines" },
-                    { label: "Trademark", value: "PRIME HIP® — Registered under Class 10, Trade Marks Registry, India" },
-                    { label: "Manufacturing Licence", value: "CDSCO Manufacturing Licence No. MH-MDA-2022-00145" },
-                    { label: "Quality Certificate", value: "ISO 13485:2016 — Medical Device Quality Management System" },
-                  ].map((item, i) => (
-                    <div key={i} className="bg-gray-50 rounded-xl p-4 border border-border">
-                      <div className="font-bold text-foreground text-xs uppercase tracking-wider mb-1">{item.label}</div>
-                      <div className="text-xs leading-relaxed">{item.value}</div>
-                    </div>
-                  ))}
-                </div>
+              <h3 className="text-2xl font-display font-extrabold mb-8">
+                Memberships & Achievements
+              </h3>
+              <div className="grid sm:grid-cols-2 gap-4 text-sm text-muted-foreground">
+                {[
+                  { label: "MRCVS", value: "Member, Royal College of Veterinary Surgeons, United Kingdom" },
+                  { label: "AO VET Member", value: "AO Foundation — International expertise in veterinary fracture management" },
+                  { label: "ESVOT Member", value: "European Society of Veterinary Orthopaedics & Traumatology" },
+                  { label: "Limca Book of Records", value: "Listed 2020–2021 for outstanding contribution to veterinary medicine in India" },
+                ].map((item, i) => (
+                  <div key={i} className="bg-gray-50 rounded-xl p-4 border border-border">
+                    <div className="font-bold text-foreground text-xs uppercase tracking-wider mb-1">{item.label}</div>
+                    <div className="text-xs leading-relaxed">{item.value}</div>
+                  </div>
+                ))}
               </div>
             </div>
           </motion.div>
-        </div>
-      </section>
-
-      {/* TIMELINE */}
-      <section className="py-28 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55 }}
-            className="text-center mb-20"
-          >
-            <h2 className="text-4xl font-display font-extrabold mb-4">The Prime Hip Journey</h2>
-            <p className="text-muted-foreground text-lg">From a surgeon's frustration to a national breakthrough — eight years in the making.</p>
-          </motion.div>
-
-          <div className="relative">
-            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#00B5A3]/5 via-[#00B5A3]/40 to-[#00B5A3]/5" />
-            <div className="space-y-10">
-              {timeline.map((step, i) => (
-                <motion.div
-                  key={i}
-                  initial={{ opacity: 0, x: -24 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: i * 0.08, duration: 0.5 }}
-                  className="relative flex gap-8"
-                >
-                  <div className="relative flex-shrink-0">
-                    <div className="w-16 h-16 rounded-2xl bg-white border-2 border-[#00B5A3]/30 shadow-md flex flex-col items-center justify-center z-10">
-                      <span className="text-xs font-bold text-[#00B5A3] leading-none">{step.year}</span>
-                    </div>
-                  </div>
-                  <div className="bg-white border border-border rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-[#00B5A3]/30 transition-all duration-200 flex-1">
-                    <h3 className="font-extrabold text-lg mb-2 text-foreground">{step.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{step.text}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 
@@ -272,7 +246,7 @@ export default function About() {
             Made in India.<br />World-Class Standard.
           </h2>
           <p className="text-white/80 text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
-            Prime Hip proves that the finest medical-grade orthopaedic implant for canines doesn't need to come from Europe or America. It can come from Pune. And it does.
+            Prime Hip proves that the finest medical-grade orthopaedic implant for canines doesn't need to come from Europe or America. It can come from India. And it does.
           </p>
           <Link
             href="/contact"
