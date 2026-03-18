@@ -1,9 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: 'Inter', sans-serif;
-  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-sans:
+    -apple-system,
+    BlinkMacSystemFont,
+    "SF Pro Display",
+    "SF Pro Text",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  --font-display:
+    -apple-system,
+    BlinkMacSystemFont,
+    "SF Pro Display",
+    "SF Pro Text",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
 
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
@@ -24,12 +37,10 @@
 }
 
 :root {
-  /* Pure white background */
   --background: 0 0% 100%;
-  /* Near-black text #0A0A0A */
   --foreground: 0 0% 4%;
 
-  /* Prime Hip Teal: #00B5A3 = hsl(174, 100%, 35.5%) */
+  /* Prime Hip Teal: #00B5A3 */
   --primary: 174 100% 35.5%;
   --primary-foreground: 0 0% 100%;
 
@@ -38,7 +49,7 @@
 
   /* Section alternate bg — very light teal tint #F8FFFE */
   --muted: 174 60% 98.5%;
-  /* Body text — dark charcoal #404040 */
+  /* Body text dark charcoal #404040 */
   --muted-foreground: 0 0% 25%;
 
   --accent: 174 100% 35.5%;
@@ -81,21 +92,37 @@
 @layer base {
   * {
     @apply border-border;
+    font-family:
+      -apple-system,
+      BlinkMacSystemFont,
+      "SF Pro Display",
+      "SF Pro Text",
+      "Helvetica Neue",
+      Arial,
+      sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
   }
 
   body {
     background: #ffffff;
     color: #0A0A0A;
-    @apply font-sans;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-display);
-    @apply tracking-tight font-extrabold;
+    font-family:
+      -apple-system,
+      BlinkMacSystemFont,
+      "SF Pro Display",
+      "SF Pro Text",
+      "Helvetica Neue",
+      Arial,
+      sans-serif;
+    @apply tracking-tight font-bold;
     color: #0A0A0A;
   }
 
@@ -117,7 +144,6 @@
     @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-teal-400;
   }
 
-  /* Section teal-tinted alternate background */
   .bg-section-alt {
     background-color: #F8FFFE;
   }
